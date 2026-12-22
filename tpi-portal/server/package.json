@@ -1,0 +1,1 @@
+{"name":"tpi-api","version":"1.0.0","type":"module","scripts":{"start":"node --env-file=.env index.js","dev":"node --env-file=.env --watch index.js"},"dependencies":{"express":"^4.21.2","cors":"^2.8.5","mongodb":"^6.15.0","firebase-admin":"^13.2.0","multer":"^2.0.2"}}
